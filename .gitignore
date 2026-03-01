@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Downloaded files
+crawled_files/
+
+# Meta files
+*.log
+*.pickle
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# Moodle Cookie 文件
+# 请将从浏览器获取的Cookie粘贴到下面
+
+# 获取方法：
+# 1. 在Epiphany浏览器中完成登录
+# 2. 按F12打开开发者工具，切换到Console标签
+# 3. 粘贴以下JavaScript并按回车：
+#    document.cookie
+# 4. 复制输出的Cookie字符串，粘贴到下面
+
+# 请将Cookie粘贴到下面（替换整个文件内容）：
+COOKIE_HERE
+
+# 示例格式：
+# MoodleSession=xxxxxxxxxxxx; MoodleSessionTest=yyyyyyyyyy; other_cookie=value
